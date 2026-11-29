@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
@@ -10,7 +10,7 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
 
     <PackageId>Aba.Net</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <Authors>Israel Iyonsi</Authors>
     <Description>Correct, zero-dependency validator for US ABA routing and transit numbers. Fully offline: verifies the 9-digit length, the ABA checksum (3-7-1 weighting), and the Federal Reserve routing-symbol range, and reports the district and category on success and a typed reason on failure.</Description>
     <PackageTags>aba;routing-number;transit-number;aba-routing;check-digit;checksum;banking;payments;ach;us-bank;validation;fintech</PackageTags>
